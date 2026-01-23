@@ -117,9 +117,6 @@ const MutationAdd = () => {
       {mutation.isError && <p>Error adding product</p>}
       {mutation.isSuccess && <p>Product added successfully!</p>}
     </div>
-
-
-
     </div>
   )
 }
