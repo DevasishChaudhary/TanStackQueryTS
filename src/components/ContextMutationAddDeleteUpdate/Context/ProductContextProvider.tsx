@@ -103,7 +103,6 @@ const ProductContextProvider = ({children}:ProductProviderProps) => {
                         ...old,
                         products:old.products.filter((product)=>product.id !== deletedId),
                         total:old.total-1,
-
                     };
                 },
             )

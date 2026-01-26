@@ -24,8 +24,6 @@ const AddProduct = () => {
 
     setError('');
 
-    
-
     addProducts({
       title,
       price,
@@ -100,7 +98,7 @@ const AddProduct = () => {
     // </div>
 
 
-      
+
     <div className="min-h-screen  from-blue-100 to-indigo-100 flex items-center justify-center p-4">
       <div className="bg-white w-full max-w-md rounded-2xl shadow-2xl p-8 border border-gray-200">
         <h2 className="text-3xl font-bold text-gray-800 mb-6 text-center">
